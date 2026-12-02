@@ -1,0 +1,32 @@
+# Reading C:/intelFPGA/18.1/modelsim_ase/tcl/vsim/pref.tcl
+# OpenFile {C:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/ALU.v}
+vsim work.RISCV_CPU_tb
+# vsim work.RISCV_CPU_tb 
+# Start time: 19:02:45 on Dec 02,2026
+# Loading work.RISCV_CPU_tb
+# Loading work.RISCV_CPU
+# Loading work.Program_Counter
+# Loading work.Instruction_Memory
+# Loading work.Register_File
+# Loading work.Immediate_Generator
+# Loading work.Branch_Comparator
+# Loading work.ALU
+# Loading work.Data_Memory
+# Loading work.Control_Unit
+add wave -position insertpoint  \
+sim:/RISCV_CPU_tb/dut/u_pc/clk
+add wave -position insertpoint  \
+sim:/RISCV_CPU_tb/dut/u_pc/next_pc
+add wave -position insertpoint  \
+sim:/RISCV_CPU_tb/dut/u_pc/pc
+add wave -position insertpoint  \
+sim:/RISCV_CPU_tb/dut/u_imem/inst
+add wave -position insertpoint  \
+sim:/RISCV_CPU_tb/dut/u_imem/mem
+add wave -position insertpoint  \
+sim:/RISCV_CPU_tb/dut/u_rf/regs
+run
+run
+run
+run
+run

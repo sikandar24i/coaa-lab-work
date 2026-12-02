@@ -1,0 +1,230 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files
+vALU
+Z1 !s110 1796200965
+!i10b 1
+!s100 bkoVG@kch>5dCQd_YM<o53
+IR@GeRzZb=2c;aS8^^M85z0
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+Z3 w1795354899
+8C:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/ALU.v
+FC:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/ALU.v
+L0 1
+Z4 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z5 !s108 1796200965.000000
+!s107 C:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/ALU.v|
+!s90 -reportprogress|300|-work|work|C:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/ALU.v|
+!i113 1
+Z6 o-work work
+Z7 tCvgOpt 0
+n@a@l@u
+vBranch_Comparator
+R1
+!i10b 1
+!s100 OoKe^DkhDM94;j^ioOS7i1
+IReAdYe^TaA7N]l7n^Rbz82
+R2
+R0
+R3
+8C:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/Branch Comparator.v
+FC:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/Branch Comparator.v
+L0 1
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/Branch Comparator.v|
+!s90 -reportprogress|300|-work|work|C:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/Branch Comparator.v|
+!i113 1
+R6
+R7
+n@branch_@comparator
+vControl_Unit
+R1
+!i10b 1
+!s100 b5_SI4KXNLY^e6?LWD5zF1
+Io=zZjDBF^nA;;^omjV=lH0
+R2
+R0
+R3
+8C:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/Control Unit.v
+FC:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/Control Unit.v
+L0 1
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/Control Unit.v|
+!s90 -reportprogress|300|-work|work|C:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/Control Unit.v|
+!i113 1
+R6
+R7
+n@control_@unit
+vData_Memory
+R1
+!i10b 1
+!s100 @nC];lAH?SAKeeDf0PUZ01
+I`1Lm4A?:OQC1eFFOJoYOU0
+R2
+R0
+R3
+8C:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/DMEM.v
+FC:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/DMEM.v
+L0 1
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/DMEM.v|
+!s90 -reportprogress|300|-work|work|C:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/DMEM.v|
+!i113 1
+R6
+R7
+n@data_@memory
+vImmediate_Generator
+Z8 !s110 1796200966
+!i10b 1
+!s100 k?TV9Zh88MQg^8RojADzJ3
+I?]DdG0R;A2PigB<d4Ph=I0
+R2
+R0
+R3
+8C:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/ImmGen.v
+FC:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/ImmGen.v
+L0 1
+R4
+r1
+!s85 0
+31
+Z9 !s108 1796200966.000000
+!s107 C:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/ImmGen.v|
+!s90 -reportprogress|300|-work|work|C:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/ImmGen.v|
+!i113 1
+R6
+R7
+n@immediate_@generator
+vInstruction_Memory
+!s110 1796202086
+!i10b 1
+!s100 <cCS0^7LLF1J]HSTNSVSC2
+IP90LX2jTaHKT@DD>XDaJk0
+R2
+R0
+w1796202081
+8C:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/IMEM.v
+FC:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/IMEM.v
+L0 1
+R4
+r1
+!s85 0
+31
+!s108 1796202086.000000
+!s107 C:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/IMEM.v|
+!s90 -reportprogress|300|-work|work|C:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/IMEM.v|
+!i113 1
+R6
+R7
+n@instruction_@memory
+vProgram_Counter
+R8
+!i10b 1
+!s100 8N;@`7<1b4d9XDEoA=I9[2
+IWI^bMh10O_`ao0WR^G^_42
+R2
+R0
+R3
+8C:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/Program Counter.v
+FC:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/Program Counter.v
+L0 1
+R4
+r1
+!s85 0
+31
+R9
+!s107 C:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/Program Counter.v|
+!s90 -reportprogress|300|-work|work|C:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/Program Counter.v|
+!i113 1
+R6
+R7
+n@program_@counter
+vRegister_File
+R8
+!i10b 1
+!s100 Ao5b>WE6:h]IYl7m2cRhQ2
+Iizl;DI]f2A;5?c]H3S=Qi0
+R2
+R0
+R3
+8C:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/Register File.v
+FC:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/Register File.v
+L0 1
+R4
+r1
+!s85 0
+31
+R9
+!s107 C:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/Register File.v|
+!s90 -reportprogress|300|-work|work|C:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/Register File.v|
+!i113 1
+R6
+R7
+n@register_@file
+vRISCV_CPU
+R1
+!i10b 1
+!s100 L>^?hlSAdGAPY1ef7fhJb2
+I`@A^iIbIR`Z2SC0fmB^XN0
+R2
+R0
+R3
+8C:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/Datapath (CPU).v
+FC:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/Datapath (CPU).v
+L0 1
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/Datapath (CPU).v|
+!s90 -reportprogress|300|-work|work|C:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/Datapath (CPU).v|
+!i113 1
+R6
+R7
+n@r@i@s@c@v_@c@p@u
+vRISCV_CPU_tb
+R8
+!i10b 1
+!s100 LOmILLE?[83hHOP<][_=_2
+IQWBD_F9[?R3[C8X>?T6cU0
+R2
+R0
+R3
+8C:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/testbench.v
+FC:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/testbench.v
+L0 1
+R4
+r1
+!s85 0
+31
+R9
+!s107 C:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/testbench.v|
+!s90 -reportprogress|300|-work|work|C:/Users/sikan/OneDrive - FAST National University/Documents/Study/Semester 5/Computer Org. & Arch/Project/Verilog HDL Files/testbench.v|
+!i113 1
+R6
+R7
+n@r@i@s@c@v_@c@p@u_tb
